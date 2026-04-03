@@ -1,0 +1,15 @@
+# Binários e arquivos de compilação
+build/
+sdkconfig
+sdkconfig.old
+
+# Configurações do VS Code
+.vscode/
+.devcontainer/
+
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
+
+# Logs e arquivos de sistema
+*.log
