@@ -1,4 +1,4 @@
-# Atividade: Comunicação MQTT com ESP32-C6
+# Atividade: Comunicação MQTT
 
 ## 📝 Descrição do Projeto
 Este projeto demonstra a implementação do protocolo **MQTT (Message Queuing Telemetry Transport)** utilizando o framework **ESP-IDF** em uma placa **ESP32-C6**. O objetivo da atividade foi estabelecer uma comunicação bidirecional (Publicação e Assinatura) entre o microcontrolador e um Broker local configurado em uma máquina com sistema operacional **Fedora**.
